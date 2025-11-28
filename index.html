@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Review Blog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🎬 Movie Review Blog</h1>
+    <nav>
+        <a href="./index.html">Home</a>
+        <a href="./latest.html">Latest Reviews</a>
+        <a href="#">Top Movies</a>
+    </nav>
+</header>
+
+<main>
+    <article class="post">
+        <img src="https://wallpapercave.com/wp/wp9256040.jpg" alt="Movie Poster">
+        <h2>Interstellar</h2>
+        <p>A brilliant sci-fi journey through space, emotion, and time. Directed by Christopher Nolan.</p>
+    </article>
+
+    <article class="post">
+        <img src="https://images5.alphacoders.com/112/1122037.jpg" alt="Movie Poster">
+        <h2>Inception</h2>
+        <p>A mind-bending thriller exploring dreams within dreams. Stunning visuals and storytelling.</p>
+    </article>
+
+    <section id="commentSection">
+        <h3>Leave a Comment</h3>
+        <form onsubmit="return checkComment()">
+            <textarea id="commentBox" placeholder="Write your comment..."></textarea><br>
+            <button type="submit">Post Comment</button>
+        </form>
+    </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
